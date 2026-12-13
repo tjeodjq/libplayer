@@ -26,10 +26,19 @@ Plex, Shyni, IPTV(M3U + XMLTV 편성표), 텔레그램, YouTube, 라디오·팟�
   고르지 않은 항목은 홈·검색·이어보기에서 빠지고 주소를 알아도 열리지 않습니다.
 - 그 밖에 라디오·팟캐스트, BookOasis(도서·플러그인 뷰어), 정주행 채널, 캐스트, MCP(AI 앱 연결)를 지원합니다.
 
+## Windows에서 쓰기 (도커 몰라도 됩니다)
+
+1. [릴리스](https://github.com/tjeodjq/libplayer/releases)에서 `LibPlayer-windows-x64.zip`을 받습니다.
+2. 압축을 풉니다.
+3. **`LibPlayer.exe`를 더블클릭**합니다. 브라우저가 자동으로 열립니다.
+
+설치 프로그램·도커·파이썬이 필요 없습니다. 자세한 내용은 [Windows 무설치판 설치](docs/install-windows.md)를 보세요.
+
 ## 문서
 
 | 문서 | 내용 |
 |---|---|
+| 🪟 [Windows 무설치판](docs/install-windows.md) | zip 풀고 `LibPlayer.exe` 더블클릭 (ffmpeg·yt-dlp 포함) |
 | 🐳 [도커 설치](docs/install-docker.md) | Docker Compose 설치 → 볼륨·포트 → 업데이트·백업 |
 | ⚙️ [설정 가이드](docs/setup-guide.md) | 소스 넣기(Plex·Shyni·텔레그램·IPTV·YouTube·BookOasis), 공통 재생, 메뉴·장르, 권한, 문제 해결 |
 
