@@ -34,11 +34,20 @@ Plex, Shyni, IPTV(M3U + XMLTV 편성표), 텔레그램, YouTube, 라디오·팟�
 
 설치 프로그램·도커·파이썬이 필요 없습니다. 자세한 내용은 [Windows 무설치판 설치](docs/install-windows.md)를 보세요.
 
+## Linux에서 쓰기 (도커 몰라도 됩니다)
+
+1. [릴리스](https://github.com/tjeodjq/libplayer/releases)에서 `LibPlayer-linux-x64.tar.gz`를 받습니다.
+2. 압축을 풉니다: `tar -xzf LibPlayer-linux-x64.tar.gz`
+3. 실행합니다: `cd LibPlayer && ./LibPlayer` — 브라우저가 자동으로 열립니다.
+
+설치 프로그램·도커·파이썬이 필요 없습니다. 자세한 내용은 [Linux 무설치판 설치](docs/install-linux.md)를 보세요.
+
 ## 문서
 
 | 문서 | 내용 |
 |---|---|
 | 🪟 [Windows 무설치판](docs/install-windows.md) | zip 풀고 `LibPlayer.exe` 더블클릭 (ffmpeg·yt-dlp 포함) |
+| 🐧 [Linux 무설치판](docs/install-linux.md) | tar.gz 풀고 `./LibPlayer` 실행 (ffmpeg·yt-dlp 포함) |
 | 🐳 [도커 설치](docs/install-docker.md) | Docker Compose 설치 → 볼륨·포트 → 업데이트·백업 |
 | ⚙️ [설정 가이드](docs/setup-guide.md) | 소스 넣기(Plex·Shyni·텔레그램·IPTV·YouTube·BookOasis), 공통 재생, 메뉴·장르, 권한, 문제 해결 |
 
