@@ -1,0 +1,27 @@
+name: docker-publish
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: version tag
+        required: true
+        default: "1.0.48"
+permissions:
+  contents: read
+  packages: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Publish image
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          echo "$GH_TOKEN" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
+          docker pull "ghcr.io/tjeodjq/libplayer:$VERSION"
+          printf 'FROM ghcr.io/tjeodjq/libplayer:%s\nLABEL org.opencontainers.image.source="https://github.com/tjeodjq/libplayer"\n' "$VERSION" > Dockerfile.link
+          docker build -f Dockerfile.link -t ghcr.io/tjeodjq/libplayer:latest -t "ghcr.io/tjeodjq/libplayer:$VERSION" .
+          docker push ghcr.io/tjeodjq/libplayer:latest
+          docker push "ghcr.io/tjeodjq/libplayer:$VERSION"
+          docker logout ghcr.io
