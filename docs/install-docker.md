@@ -66,8 +66,7 @@ services:
       - "8899:8899"
 ```
 
-특정 버전으로 고정하려면 `ghcr.io/tjeodjq/libplayer:1.0.2`처럼 버전 태그를 씁니다.
-소스에서 직접 빌드하는 경우(개발자)만 저장소를 clone해 `build: .`로 바꿉니다.
+특정 버전으로 고정하려면 `ghcr.io/tjeodjq/libplayer:1.0.74`처럼 버전 태그를 씁니다.
 
 ---
 
